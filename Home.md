@@ -5,7 +5,7 @@
 50 GB+ files. Over 100,000,000 rows. Around 35 MB of RAM.
 No Microsoft Office required, no installer, no licence key, no account.
 
-[**⬇ Download for Windows**](../../releases/latest) ·
+[**⬇ Download for Windows**](../../releases/download/2.5/) ·
 [Product page](https://dataxone.com/free-large-csv-and-excel-viewer-for-windows.html) ·
 [Report a bug](mailto:tools@dataxone.com)
 
